@@ -1,0 +1,68 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #08111f;
+  --color-graphite: #162235;
+  --color-steel: #607089;
+  --color-mist: #eef5fb;
+  --color-panel: #f7fafc;
+  --color-line: #d8e3ef;
+  --color-energy: #0b64d8;
+  --color-cyanline: #38bdf8;
+  --color-deepblue: #0a2a5e;
+
+  --shadow-industrial: 0 24px 70px rgba(8, 17, 31, 0.14);
+  --shadow-glow: 0 0 42px rgba(56, 189, 248, 0.22);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  overflow-x: hidden;
+}
+
+body {
+  margin: 0;
+  background: #ffffff;
+  color: #08111f;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: rgba(11, 100, 216, 0.18);
+  color: #08111f;
+}
+
+.section-shell {
+  width: min(1180px, calc(100% - 32px));
+  margin: 0 auto;
+}
+
+.industrial-grid {
+  background-image:
+    linear-gradient(rgba(255, 255, 255, 0.06) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.06) 1px, transparent 1px);
+  background-size: 42px 42px;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(22px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.fade-up {
+  animation: fadeUp 0.75s ease both;
+}
